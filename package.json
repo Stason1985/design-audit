@@ -1,6 +1,6 @@
 {
   "name": "design-audit-spru",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Находит в HTML/CSS типичные признаки сгенерированного дизайна: градиентный текст, glassmorphism, пустые секции, одинаковые CTA, стены одинаковых карточек, теневой спам, мелкий шриф",
   "license": "MIT",
   "type": "module",
@@ -38,5 +38,6 @@
   "engines": {
     "node": ">=18"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/design-audit"
 }

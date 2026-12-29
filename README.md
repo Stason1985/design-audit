@@ -21,6 +21,12 @@ npx -y skills add Stason1985/design-audit
 - MCP: `https://spru-skills-mcp.spru.run/mcp/design-audit/mcp`
 - npm: `npx -y design-audit-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/design-audit/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `design_audit_run, design_audit_demo, design_audit_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.

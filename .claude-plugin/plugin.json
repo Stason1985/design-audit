@@ -1,0 +1,27 @@
+{
+  "name": "design-audit",
+  "version": "0.1.0",
+  "description": "Находит в HTML/CSS типичные признаки сгенерированного дизайна: градиентный текст, glassmorphism, пустые секции, одинаковые CTA, стены одинаковых карточек, теневой спам, мелкий шриф",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/design-audit",
+  "license": "MIT",
+  "keywords": [
+    "design-audit",
+    "design audit",
+    "html",
+    "css",
+    "ui review",
+    "lint",
+    "landing",
+    "вёрстка",
+    "дизайн",
+    "лендинг",
+    "проверка"
+  ],
+  "skills": [
+    "./skills/design-audit"
+  ]
+}

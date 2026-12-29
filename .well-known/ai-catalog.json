@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "name": "design-audit",
+  "description": "Находит в HTML/CSS типичные признаки сгенерированного дизайна: градиентный текст, glassmorphism, пустые секции, одинаковые CTA, стены одинаковых карточек, теневой спам, мелкий шриф",
+  "servers": [
+    {
+      "name": "io.github.Stason1985/design-audit",
+      "description": "Находит в HTML/CSS типичные признаки сгенерированного дизайна: градиентный текст, glassmorphism, пустые секции, одинаковые CTA, стены одинаковых карточек, теневой спам, мелкий шриф",
+      "version": "0.1.0",
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "design-audit-spru",
+          "version": "0.1.0"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://spru-skills-mcp.spru.run/mcp/design-audit/mcp"
+        }
+      ]
+    }
+  ]
+}
